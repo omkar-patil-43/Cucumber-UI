@@ -34,22 +34,7 @@ Design Pattern: Page Object Model (POM)
 
 Execution: Parallel using TestNG & Cucumber options
 
-📂 Project Structure
-UIAutomationProject/
-│── src/test/java/
-│   ├── features/          # Gherkin feature files
-│   ├── stepdefinitions/   # Step Definitions for feature files
-│   ├── pages/             # Page Object Model classes
-│   ├── hooks/             # Cucumber hooks (Before/After)
-│   ├── runners/           # Cucumber Test Runners
-│   ├── utils/             # Utilities (browser, waits, config, reusable methods)
-│
-│── src/test/resources/
-│   ├── config.properties  # Environment configurations
-│
-│── reports/               # Execution reports (Extent + Screenshots)
-│── pom.xml                # Maven dependencies
-│── README.md              # Project documentation
+
 
 🚀 How to Run
 1️⃣ Clone the repo
